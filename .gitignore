@@ -1,0 +1,3 @@
+__pycache__/
+*.pyc
+pneu_cnn_model.h5
